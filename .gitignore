@@ -6,6 +6,7 @@
 !/experiments/
 
 /exploration/*
+!/exploration/README.md
 !/exploration/*.py
 !/exploration/*.ipynb
 

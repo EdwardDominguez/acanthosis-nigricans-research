@@ -2,8 +2,8 @@
 
 This repository tracks exploratory data analysis code and the information needed to reproduce experiments.
 
-- `exploration/` holds reviewed Python scripts and notebooks.
-- `experiments/` holds short Markdown records for runs worth comparing or reproducing.
+- [Exploration](exploration/README.md) holds reviewed Python scripts and notebooks.
+- [Experiment records](experiments/README.md) holds short Markdown records for runs worth comparing or reproducing.
 
 ## Record an experiment
 
