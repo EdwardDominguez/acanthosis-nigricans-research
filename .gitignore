@@ -1,0 +1,17 @@
+# Track only the documentation and source file types listed below.
+/*
+!/.gitignore
+!/README.md
+!/exploration/
+!/experiments/
+
+/exploration/*
+!/exploration/*.py
+!/exploration/*.ipynb
+
+/experiments/*
+!/experiments/*.md
+
+**/.env*
+**/*_private.*
+**/*_privado.*
