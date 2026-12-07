@@ -1,0 +1,22 @@
+# AN-INFRA-001. Preserve indexed bytes across platforms.
+experiments/AN-E1-001/run-02/best.pth filter=lfs diff=lfs merge=lfs -text
+experiments/AN-E1-001/run-02/config.json -text
+experiments/AN-E1-001/baseline-lock.json -text
+experiments/AN-E1-002/pc-fp32-01/mobilenetv3-small-fp32.onnx filter=lfs diff=lfs merge=lfs -text
+experiments/AN-E1-002/pc-int8-classifier-01/mobilenetv3-small-int8-qdq.onnx filter=lfs diff=lfs merge=lfs -text
+experiments/AN-E1-002/pc-int8-02/mobilenetv3-small-int8-qdq.onnx filter=lfs diff=lfs merge=lfs -text
+experiments/AN-E1-002/mobile-prelim/fp32/mobilenetv3-small-fp32.with_runtime_opt.ort filter=lfs diff=lfs merge=lfs -text
+experiments/AN-E1-002/mobile-prelim/fp32/mobilenetv3-small-fp32.required_operators.with_runtime_opt.config -text
+experiments/AN-E1-002/mobile-prelim/smoke-fixtures/reference.f32 -text
+experiments/AN-E1-002/mobile-prelim/smoke-fixtures/reference.json -text
+exploration/train_an_e1_001.py -text
+exploration/verify_an_e1_001.py -text
+exploration/an_e1_002_pc.py -text
+exploration/an_e1_002_int8.py -text
+exploration/an_e1_002_mobile_verify.py -text
+exploration/an_e1_002_device.py -text
+exploration/AnMobileBench.java -text
+exploration/AnMobileValidation.java -text
+experiments/AN-INFRA-001-android-preprocessing.json -text
+exploration/verify_shared_artifacts.py -text
+exploration/an_e1_002_android_close.py -text

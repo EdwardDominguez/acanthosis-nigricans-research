@@ -1,0 +1,34 @@
+{
+  "version": "AN-E1-002 Android preprocessing snapshot",
+  "owner_role": "Aplicación móvil e integración",
+  "runtime": {
+    "android_api_observed": 34,
+    "abi": "arm64-v8a",
+    "onnxruntime_android": "1.24.3",
+    "execution_provider": "CPU",
+    "intra_op_threads": 2,
+    "inter_op_threads": 1
+  },
+  "tensor": {
+    "name": "image",
+    "shape": [1, 3, 224, 224],
+    "dtype": "float32",
+    "layout": "NCHW",
+    "channels": ["R", "G", "B"],
+    "scale_divisor": 255,
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "implementations": {
+    "validation": {
+      "path": "exploration/AnMobileValidation.java",
+      "jpeg_decode": "BitmapFactory, ARGB_8888 requested, density scaling disabled",
+      "resize": "direct separable bilinear, anti-aliasing support on downsampling, 22-bit fixed point"
+    },
+    "historical_benchmark": {
+      "path": "exploration/AnMobileBench.java",
+      "jpeg_decode": "BitmapFactory",
+      "resize": "Bitmap.createScaledBitmap with filtering"
+    }
+  }
+}

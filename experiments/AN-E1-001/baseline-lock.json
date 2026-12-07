@@ -1,0 +1,35 @@
+{
+  "baseline": "AN-E1-001",
+  "run": "run-02",
+  "epoch": 5,
+  "files": {
+    "experiments/AN-E1-001/run-02/best.pth": {
+      "sha256": "f20b7c240e0e3d0fe8bfc09a8dfb0b8293dfe98ada6c8169d251ee158830f35b",
+      "bytes": 6221143
+    },
+    "experiments/AN-E1-001/run-02/config.json": {
+      "sha256": "2053e9559f0360494ef645a8079217b76349172a29a284609e84bd8a22199e49",
+      "bytes": 1632
+    },
+    "experiments/AN-E1-001/run-02/metrics.json": {
+      "sha256": "08e3093580c6b104ca104cd41a18c5051154f3f11fd831edc69d763be48fdc7e",
+      "bytes": 5760
+    },
+    "experiments/AN-E1-001/run-02/history.json": {
+      "sha256": "9589acfbba4452ee258c56c77ea5198bcb4f911f6d53f24e8cd865d0445c3a7e",
+      "bytes": 7917
+    },
+    "experiments/AN-E1-001/run-02/verification.json": {
+      "sha256": "d66810d8888cb23de179e3f0faa3128577ee0e1246e3628102358c0e41cb88bb",
+      "bytes": 1524
+    },
+    "experiments/AN-E1-001/run-02/train_predictions.csv": {
+      "sha256": "7a167258a63071a232ccba747fc423912cb9c48a206ed82b720a5532140698e6",
+      "bytes": 165815
+    },
+    "experiments/AN-E1-001/run-02/valid_predictions.csv": {
+      "sha256": "6ecf974b74ed6dea1783875af5af800d7149a12ece997869c564010f728a4c65",
+      "bytes": 20201
+    }
+  }
+}

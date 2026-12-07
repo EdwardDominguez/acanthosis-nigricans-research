@@ -1,0 +1,237 @@
+{
+  "id": "AN-INFRA-001",
+  "schema_version": 1,
+  "repository": "EdwardDominguez/acanthosis-nigricans-research",
+  "artifacts": [
+    {
+      "path": "experiments/AN-E1-001/run-02/best.pth",
+      "sha256": "f20b7c240e0e3d0fe8bfc09a8dfb0b8293dfe98ada6c8169d251ee158830f35b",
+      "bytes": 6221143,
+      "version": "AN-E1-001/run-02 epoch 5",
+      "responsible_role": "Visión artificial y modelos",
+      "provenance": "experiments/AN-E1-001/baseline-lock.json",
+      "storage": "git-lfs",
+      "historical_hash_verified": true,
+      "status": "frozen baseline"
+    },
+    {
+      "path": "experiments/AN-E1-001/run-02/config.json",
+      "sha256": "2053e9559f0360494ef645a8079217b76349172a29a284609e84bd8a22199e49",
+      "bytes": 1632,
+      "version": "AN-E1-001/run-02",
+      "responsible_role": "Visión artificial y modelos",
+      "provenance": "experiments/AN-E1-001/baseline-lock.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "experiments/AN-E1-001/baseline-lock.json",
+      "sha256": "1757a1213e3c4ec6179077e32e0cc905358c1154fdf59c49308eaad3c5c857c8",
+      "bytes": 1273,
+      "version": "AN-E1-001/run-02",
+      "responsible_role": "Visión artificial y modelos",
+      "provenance": "Local baseline freeze record",
+      "storage": "git"
+    },
+    {
+      "path": "experiments/AN-E1-002/pc-fp32-01/mobilenetv3-small-fp32.onnx",
+      "sha256": "8976a443bbea285af39fb15fb79ad522517ac739d21172ff9bb73ca06b2a0b0d",
+      "bytes": 6097437,
+      "version": "AN-E1-002/pc-fp32-01 / opset 17",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/pc-fp32-01/report.json",
+      "storage": "git-lfs",
+      "historical_hash_verified": true,
+      "status": "FP32 reference"
+    },
+    {
+      "path": "experiments/AN-E1-002/pc-int8-classifier-01/mobilenetv3-small-int8-qdq.onnx",
+      "sha256": "8878ed9ba1608627e09a031d36a59a0c52ccc0d2663bf132e15ce56395e75523",
+      "bytes": 4343080,
+      "version": "AN-E1-002/pc-int8-classifier-01 / QDQ",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/pc-int8-classifier-01/report.json",
+      "storage": "git-lfs",
+      "historical_hash_verified": true,
+      "status": "mixed INT8/FP32 candidate"
+    },
+    {
+      "path": "experiments/AN-E1-002/pc-int8-02/mobilenetv3-small-int8-qdq.onnx",
+      "sha256": "567077991857e129c7131f28ab8ac3f642cae9002516ecce3ea500c007a04296",
+      "bytes": 1847729,
+      "version": "AN-E1-002/pc-int8-02 / QDQ",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/pc-int8-02/report.json",
+      "storage": "git-lfs",
+      "historical_hash_verified": true,
+      "status": "historical full INT8 candidate"
+    },
+    {
+      "path": "experiments/AN-E1-002/mobile-prelim/fp32/mobilenetv3-small-fp32.with_runtime_opt.ort",
+      "sha256": "d51327747a522f6ef912dd6af1cb9f36dfe41ad89c290fa05c26288be16b9f37",
+      "bytes": 6170096,
+      "version": "AN-E1-002/mobile-prelim/fp32",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/mobile-prelim/conversion-report.json",
+      "storage": "git-lfs",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "experiments/AN-E1-002/mobile-prelim/fp32/mobilenetv3-small-fp32.required_operators.with_runtime_opt.config",
+      "sha256": "486764c28679ebb99af248a31edf62f08a50e19c8c4a85b102f5f8bd7f08847f",
+      "bytes": 520,
+      "version": "AN-E1-002/mobile-prelim/fp32",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/mobile-prelim/conversion-report.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "experiments/AN-E1-002/mobile-prelim/smoke-fixtures/reference.f32",
+      "sha256": "aae0d994da2472e70121946df3ec6eb4c1b3635f786287c4deaed699366e9747",
+      "bytes": 602112,
+      "version": "AN-E1-002/mobile-prelim synthetic fixture",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/mobile-prelim/runtime-manifest.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "experiments/AN-E1-002/mobile-prelim/smoke-fixtures/reference.json",
+      "sha256": "5bf7ee6cd08cf4a64d5602cb2d8f30780a0cd23cf2caa0feb5feb94f4e06a3bd",
+      "bytes": 542,
+      "version": "AN-E1-002/mobile-prelim synthetic fixture",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/mobile-prelim/runtime-manifest.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "exploration/train_an_e1_001.py",
+      "sha256": "5d33c231c86ab16d80035c9f87a930f4247d0bd91463cd74b72d018134be21e3",
+      "bytes": 9098,
+      "version": "AN-E1-001/run-02 source",
+      "responsible_role": "Visión artificial y modelos",
+      "provenance": "experiments/AN-E1-001/run-02/config.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "exploration/verify_an_e1_001.py",
+      "sha256": "7e9fd0cad0f947dcf5a65f87493c49641357080dcb3da71adf91b08f3a85b664",
+      "bytes": 5046,
+      "version": "AN-E1-001/run-02 source",
+      "responsible_role": "Visión artificial y modelos",
+      "provenance": "experiments/AN-E1-001/run-02/config.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "exploration/an_e1_002_pc.py",
+      "sha256": "f296b1aacdbe6b4344f0e6969ab79bcbda9763bc5984bb480bd14f9bbb07928b",
+      "bytes": 9336,
+      "version": "AN-E1-002 local source snapshot",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/pc-fp32-01/report.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "exploration/an_e1_002_int8.py",
+      "sha256": "555b0a336cdc315dea508dcaf92fddf5e1c1f2aadc9d13b27ac6a5155aa8c72c",
+      "bytes": 7752,
+      "version": "AN-E1-002 local source snapshot",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/pc-int8-classifier-01/report.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "exploration/an_e1_002_mobile_verify.py",
+      "sha256": "3f2fe57e34667d290b8ba91b3e89040c9067958228ef780d6944484c01f73c9b",
+      "bytes": 4909,
+      "version": "AN-E1-002 local source snapshot",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/mobile-prelim/runtime-manifest.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "exploration/an_e1_002_device.py",
+      "sha256": "1a8eaed05981c4d9c854c23bf488adef7ef4ce7c800b85fe6969ded74215c30f",
+      "bytes": 6467,
+      "version": "AN-E1-002 local source snapshot",
+      "responsible_role": "Optimización y rendimiento",
+      "provenance": "experiments/AN-E1-002/mobile-prelim/runtime-manifest.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "exploration/AnMobileBench.java",
+      "sha256": "1d29958a8ab4af5ac03859ccf098088ed60f324ae5fd8b280a7a89c6e9f6dce9",
+      "bytes": 5010,
+      "version": "AN-E1-002 local source snapshot",
+      "responsible_role": "Aplicación móvil e integración",
+      "provenance": "experiments/AN-E1-002/mobile-prelim/runtime-manifest.json",
+      "storage": "git",
+      "historical_hash_verified": true
+    },
+    {
+      "path": "exploration/AnMobileValidation.java",
+      "sha256": "1703502fce853ad1abaef135e49b6616bb2b623522f8ad14959d03882c46992b",
+      "bytes": 10404,
+      "version": "AN-E1-002 Android validation implementation snapshot",
+      "responsible_role": "Aplicación móvil e integración",
+      "provenance": "Local Android Java source",
+      "storage": "git"
+    },
+    {
+      "path": "experiments/AN-INFRA-001-android-preprocessing.json",
+      "sha256": "51a2363d603748ed10e943ee73e3463a7d9ef7885c6ce4415cf771599b1483a7",
+      "bytes": 1033,
+      "version": "AN-INFRA-001",
+      "responsible_role": "Aplicación móvil e integración",
+      "provenance": "Contract transcribed from both Android implementations and the AN-E1-002 protocol",
+      "storage": "git"
+    },
+    {
+      "path": "exploration/verify_shared_artifacts.py",
+      "sha256": "580b7d7f633a7167dc5592061daa696ede2815c2d1b9a2e9ac7966bbccc8fc4a",
+      "bytes": 2204,
+      "version": "AN-INFRA-001",
+      "responsible_role": "Infraestructura del repositorio",
+      "provenance": "Shared inventory verifier",
+      "storage": "git"
+    },
+    {
+      "path": "exploration/an_e1_002_android_close.py",
+      "sha256": "927d1dcea023984ffbc8f52d0a04940613992ac329df9f58e0bbccb865acdc78",
+      "version": "AN-E1-002 Android closure source snapshot",
+      "bytes": 15387,
+      "responsible_role": "Aplicación móvil e integración",
+      "provenance": "Local Android closure harness",
+      "storage": "git"
+    }
+  ],
+  "synthetic_smoke": {
+    "tensor": "experiments/AN-E1-002/mobile-prelim/smoke-fixtures/reference.f32",
+    "reference": "experiments/AN-E1-002/mobile-prelim/smoke-fixtures/reference.json",
+    "models": [
+      {
+        "path": "experiments/AN-E1-002/pc-fp32-01/mobilenetv3-small-fp32.onnx",
+        "reference_key": "mobilenetv3-small-fp32.with_runtime_opt.ort",
+        "label": "FP32 ONNX"
+      },
+      {
+        "path": "experiments/AN-E1-002/pc-int8-classifier-01/mobilenetv3-small-int8-qdq.onnx",
+        "reference_key": "mobilenetv3-small-int8-qdq.onnx",
+        "label": "Mixed QDQ ONNX"
+      },
+      {
+        "path": "experiments/AN-E1-002/mobile-prelim/fp32/mobilenetv3-small-fp32.with_runtime_opt.ort",
+        "reference_key": "mobilenetv3-small-fp32.with_runtime_opt.ort",
+        "label": "Android FP32 ORT on CPU"
+      }
+    ]
+  }
+}
