@@ -16,3 +16,28 @@
 **/.env*
 **/*_private.*
 **/*_privado.*
+
+# Machine-specific dataset path used by the audit notebooks.
+/dataset.local.json
+
+# Android experimental demo source. Keep its local builds and signing key ignored.
+!/mobile-demo/
+/mobile-demo/*
+!/mobile-demo/AndroidManifest.xml
+!/mobile-demo/MainActivity.java
+!/mobile-demo/build.ps1
+!/mobile-demo/README.md
+!/mobile-demo/AndroidSmoke.java
+!/mobile-demo/test-android.ps1
+!/mobile-demo/TEST-REPORT.md
+!/mobile-demo/AN-APP-003.md
+
+# AN-APP-004 experimental Android source and reports.
+!/mobile-capture/
+/mobile-capture/*
+!/mobile-capture/*.java
+!/mobile-capture/*.xml
+!/mobile-capture/*.ps1
+!/mobile-capture/*.md
+!/mobile-capture/tests/
+!/mobile-capture/tests/*.java
