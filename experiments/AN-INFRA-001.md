@@ -7,8 +7,9 @@ The private GitHub repository stores Python and Java source in Git, and the chec
 Use a GitHub identity with read access to the private repository, Git, Git LFS, and Python 3.12. From a new directory:
 
 ```text
-git clone --branch an-infra-001 https://github.com/EdwardDominguez/acanthosis-nigricans-research.git
+git clone --no-checkout https://github.com/EdwardDominguez/acanthosis-nigricans-research.git
 cd acanthosis-nigricans-research
+git checkout --detach refs/tags/an-infra-001
 git lfs pull
 python exploration/verify_shared_artifacts.py
 ```
