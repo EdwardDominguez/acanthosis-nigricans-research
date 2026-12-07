@@ -2,6 +2,12 @@
 
 The private GitHub repository stores Python and Java source in Git, and the checkpoint and model binaries in Git LFS. The [inventory](AN-INFRA-001.json) records the original paths, versions, producer roles, provenance, byte sizes, and full SHA-256 hashes. The [Android preprocessing contract](AN-INFRA-001-android-preprocessing.json) describes both Java implementations. The bitmap benchmark and the separable resampler are distinct implementations.
 
+## Access verification
+
+AN-INFRA-001 was verified using the Git credentials on the computer where Opto and App share VS Code. Two independent clean downloads of the `an-infra-001` tag at commit `c9442307a63b2606baf20f7e1db89164dccfae78` matched the byte size and SHA-256 of all 21 indexed artifacts, including the five LFS binaries. After authorization, the GitHub connector separately verified that it could read the private repository and the inventory at that tag.
+
+The [AN-E1-002 technical closeout](2026-12-06-an-e1-002-android-closeout.md) retains the paired validation results and evidence of equivalence for the 313 tensors. The [Android demo](../mobile-demo/README.md) defaults to the mixed candidate and offers the FP32 ORT reference. APK verification on an Android device is recorded separately.
+
 ## Retrieve and verify
 
 Use a GitHub identity with read access to the private repository, Git, Git LFS, and Python 3.12. From a new directory:

@@ -1,6 +1,6 @@
 {
   "version": "AN-E1-002 Android preprocessing snapshot",
-  "owner_role": "Aplicación móvil e integración",
+  "owner_role": "Mobile application and integration",
   "runtime": {
     "android_api_observed": 34,
     "abi": "arm64-v8a",
